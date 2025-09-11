@@ -1,0 +1,201 @@
+supplier_id,supplier_name,location,rating
+1,Din-Kumar,"Uluberia, Sikkim",4.25
+2,Anne Plc,"Firozabad, West Bengal",3.93
+3,Singhal Ltd,"Chinsurah, Manipur",4.32
+4,Rege-Ramesh,"Bahraich, West Bengal",4.76
+5,"Sarkar, Tailor And Badal","Jodhpur, Arunachal Pradesh",3.88
+6,Grover And Sons,"Madurai, Manipur",3.88
+7,"Mandal, Rama And Rajagopalan","Delhi, Goa",4.79
+8,"Kala, Sur And Sankaran","Miryalaguda, Tripura",4.38
+9,Gokhale Ltd,"Raebareli, Karnataka",3.77
+10,"Master, Ganesh And Chada","Srinagar, Kerala",4.27
+11,Batra Group,"Maheshtala, Punjab",3.77
+12,Sarna-Gera,"Etawah, Gujarat",3.77
+13,Barman Ltd,"Malda, Nagaland",4.12
+14,Tripathi Ltd,"Proddatur, Mizoram",3.04
+15,"Badami, Bandi And Gour","Asansol, Haryana",3.14
+16,Subramanian-Din,"Mysore, Uttar Pradesh",3.72
+17,"Karpe, Ramachandran And Chaudhary","Vellore, Assam",3.49
+18,"Borde, Boase And Borra","Meerut, Goa",4.16
+19,Sarin Ltd,"Junagadh, West Bengal",3.55
+20,"Hayer, Bajaj And Dalal","Pune, Madhya Pradesh",3.29
+21,Shroff Inc,"Aligarh, Sikkim",4.73
+22,Sangha-Sankar,"Orai, Sikkim",3.89
+23,Shenoy Inc,"Kottayam, Tripura",4.03
+24,Badami And Sons,"Kharagpur, Chhattisgarh",3.29
+25,Das Llc,"Ahmednagar, Uttarakhand",3.73
+26,Sawhney-Lanka,"Deoghar, Karnataka",4.06
+27,"Dixit, Choudhry And Krishna","Kurnool, Bihar",3.42
+28,Badal-Ratti,"Hazaribagh, Uttar Pradesh",4.19
+29,Raman Ltd,"Muzaffarpur, Tamil Nadu",3.7
+30,Loyal Plc,"Chinsurah, Uttarakhand",3.85
+31,Dar-Uppal,"Bongaigaon, West Bengal",3.7
+32,"Kale, Karan And Amble","Dehradun, Tripura",4.93
+33,Dora-Bail,"Fatehpur, Madhya Pradesh",3.99
+34,"Sinha, Chakraborty And Chowdhury","Gulbarga, Nagaland",3.47
+35,Shan-Mannan,"Nizamabad, Meghalaya",4.41
+36,Ray-Chana,"Katihar, Jharkhand",3.39
+37,"Sekhon, Sabharwal And Gaba","Panihati, West Bengal",4.1
+38,"Gour, Dugar And Apte","Faridabad, Bihar",3.02
+39,"Hayre, Bhattacharyya And Kala","Danapur, Uttarakhand",3.34
+40,"Kade, Bath And Atwal","Anantapur, Nagaland",4.1
+41,"Dhawan, Gade And Ganguly","Sagar, Haryana",4.37
+42,Behl-Bhandari,"Bathinda, Chhattisgarh",4.09
+43,Issac-Zachariah,"Mira-Bhayandar, Maharashtra",3.94
+44,Gole Llc,"Latur, Punjab",3.85
+45,Sharma-Saini,"Aurangabad, Andhra Pradesh",3.26
+46,Mane-Sridhar,"Gaya, Bihar",3.64
+47,"Chopra, Dhawan And Kibe","Bikaner, Sikkim",3.77
+48,Chada Ltd,"Tadipatri, Meghalaya",4.53
+49,Dyal-Golla,"Ramagundam, Chhattisgarh",4.17
+50,Varughese-Savant,"Gandhinagar, West Bengal",3.12
+51,"Balakrishnan, Ravi And Kuruvilla","Bhavnagar, Uttarakhand",4.16
+52,Din-Srinivas,"Dehradun, Karnataka",3.81
+53,Brahmbhatt Inc,"Amroha, Himachal Pradesh",3.66
+54,Dugal Ltd,"Kadapa, Andhra Pradesh",4.31
+55,Shanker-Sami,"Avadi, Meghalaya",4.52
+56,Chahal Inc,"Ozhukarai, Assam",4.47
+57,"Mane, Loyal And Bir","Bilaspur, Andhra Pradesh",3.58
+58,"Ben, Sura And Wali","Bongaigaon, Uttar Pradesh",3.85
+59,"Sabharwal, Sahota And Grewal","Bilaspur, Gujarat",4.17
+60,Hegde And Sons,"Bhusawal, Himachal Pradesh",4.49
+61,Sekhon Inc,"Rewa, Punjab",3.76
+62,"Mannan, Barman And Tiwari","Khora , Tamil Nadu",3.91
+63,Bera-Basu,"Madurai, Madhya Pradesh",3.45
+64,Walia Group,"Howrah, Himachal Pradesh",3.4
+65,"Vohra, Aggarwal And Gera","Singrauli, Sikkim",4.41
+66,Mandal Inc,"Ujjain, Andhra Pradesh",4.68
+67,"Bera, Bose And Virk","Aurangabad, Haryana",3.96
+68,Baral Group,"Phagwara, Chhattisgarh",4.5
+69,Rout Group,"Raebareli, West Bengal",4.18
+70,Bora-Desai,"Bally, Arunachal Pradesh",3.68
+71,"Chand, Sekhon And Chandran","Hindupur, Meghalaya",4.18
+72,Jha Plc,"Siwan, Bihar",4.77
+73,"Goel, Brar And Swamy","Miryalaguda, Uttar Pradesh",3.98
+74,"Kala, Andra And Brahmbhatt","Pune, Nagaland",4.78
+75,Dara Llc,"Davanagere, Manipur",2.69
+76,Kata Inc,"Malda, Haryana",4.41
+77,Dayal And Sons,"Rourkela, Karnataka",4.04
+78,Kibe-Dara,"Nadiad, Arunachal Pradesh",3.85
+79,Bhagat Inc,"Karaikudi, Manipur",4.05
+80,Bobal Inc,"Alappuzha, Himachal Pradesh",3.01
+81,Dani-Sama,"Madanapalle, Nagaland",3.89
+82,"Sani, Bhat And Chaudry","Kolhapur, Sikkim",4.18
+83,"Bava, Chowdhury And Halder","Vadodara, Manipur",4.74
+84,"Varma, Ray And Sodhi","Guntur, Tamil Nadu",3.74
+85,Manda-Sastry,"Proddatur, Tamil Nadu",3.6
+86,Datta Inc,"Delhi, Haryana",3.75
+87,Dani And Sons,"Miryalaguda, Haryana",4.46
+88,"Chatterjee, Sethi And Borah","Ongole, Tripura",4.16
+89,"Gole, Bhattacharyya And Mahajan","Kota, Punjab",3.74
+90,"Krish, Suri And Aggarwal","Bahraich, Arunachal Pradesh",4.26
+91,Vora Plc,"Madanapalle, Odisha",4.05
+92,Goel-Gara,"Kishanganj, Haryana",4.48
+93,"Gour, Varughese And Kannan","Meerut, Nagaland",3.65
+94,Krishnamurthy And Sons,"Begusarai, Himachal Pradesh",3.84
+95,"Bala, Bhasin And Swamy","Jammu, Maharashtra",3.8
+96,Wable-Wadhwa,"Nadiad, Jharkhand",3.27
+97,Amble Group,"Aizawl, Uttar Pradesh",4.15
+98,Salvi-Mander,"Parbhani, Telangana",4.13
+99,Mand Inc,"Malegaon, Mizoram",4.0
+100,Master Ltd,"Kollam, Meghalaya",3.88
+101,Sant-Sule,"Sikar, Manipur",3.29
+102,"Dey, Randhawa And Malhotra","Panchkula, Arunachal Pradesh",3.79
+103,Sule-Kanda,"Udaipur, Odisha",3.83
+104,Andra-Wagle,"Gandhidham, Gujarat",3.6
+105,Rajagopalan And Sons,"Katni, Karnataka",3.92
+106,"Bala, Madan And Kara","Ghaziabad, Manipur",4.2
+107,Hora-Wali,"Kishanganj, Bihar",4.94
+108,"Bhatia, Sama And Maharaj","Madanapalle, Uttarakhand",4.09
+109,Wadhwa Group,"Khandwa, Punjab",4.13
+110,Swaminathan-Sankar,"Katihar, Mizoram",3.96
+111,Walia-Devi,"Siliguri, Nagaland",3.04
+112,"Khare, Verma And Bassi","Surat, Telangana",3.99
+113,Bakshi-Raj,"Ramagundam, Kerala",4.03
+114,"Shan, Din And Soman","Bahraich, Maharashtra",5.0
+115,"Ganesh, Sheth And Khurana","Ajmer, Uttar Pradesh",3.9
+116,Gade-Khatri,"Hapur, Meghalaya",4.15
+117,Kuruvilla Ltd,"Rajpur Sonarpur, Rajasthan",3.98
+118,Dhawan-Gour,"Bhilwara, Nagaland",3.42
+119,"Wable, Raval And Shroff","Madhyamgram, Jharkhand",4.57
+120,Rau Inc,"Jamshedpur, Himachal Pradesh",4.38
+121,Khalsa Group,"Sasaram, Meghalaya",4.4
+122,Lal-Ravel,"Agra, Haryana",3.55
+123,"Solanki, Bath And Das","Ratlam, Punjab",4.7
+124,"Jaggi, Kant And Comar","Ramagundam, Rajasthan",3.3
+125,Raman Llc,"Chennai, Himachal Pradesh",4.29
+126,"Raval, Kalita And Dyal","Medininagar, Kerala",5.0
+127,Sahni-Chokshi,"Gorakhpur, Tripura",3.5
+128,"Devan, Barman And Tata","Tiruvottiyur, Jharkhand",3.72
+129,Magar-Manda,"Satna, Nagaland",4.05
+130,Goswami-Vaidya,"Jodhpur, Mizoram",3.75
+131,Saxena Inc,"Muzaffarpur, Telangana",3.22
+132,Lall Group,"Ghaziabad, Manipur",4.03
+133,"Kapur, Borra And Uppal","Shahjahanpur, Uttar Pradesh",3.47
+134,"Sridhar, Jhaveri And Korpal","Mehsana, Gujarat",4.24
+135,Brahmbhatt And Sons,"Fatehpur, Rajasthan",3.54
+136,"Rau, Bahl And Barad","Pali, Bihar",4.77
+137,"Mammen, Mandal And Gandhi","Aligarh, Jharkhand",3.61
+138,"Chakrabarti, Chana And Dugar","Moradabad, Haryana",3.84
+139,"Mane, Dewan And Char","Alwar, Jharkhand",4.41
+140,"Subramanian, Chaudhuri And Malhotra","Phusro, Arunachal Pradesh",3.38
+141,Bhattacharyya-Bhatti,"Durg, Manipur",4.11
+142,Chana Group,"Vellore, Mizoram",4.65
+143,Bath-Goda,"Firozabad, Haryana",3.2
+144,"Yohannan, Madan And Kumar","Pondicherry, Sikkim",4.09
+145,Barman Inc,"Amroha, West Bengal",4.13
+146,"Grewal, Bains And Dugar","Agartala, Goa",4.39
+147,Agate Group,"Hajipur, Madhya Pradesh",3.38
+148,"Sarkar, Kari And Mani","Kanpur, Rajasthan",3.34
+149,"Bose, Dasgupta And Gala","Machilipatnam, Arunachal Pradesh",4.26
+150,Sathe-Hora,"Hubli–Dharwad, Jharkhand",4.15
+151,"Srinivasan, Andra And Lanka","Rourkela, Manipur",4.13
+152,"Savant, Madan And Seshadri","Raebareli, Chhattisgarh",4.17
+153,Khosla Plc,"Panihati, Manipur",3.66
+154,Bandi-Walla,"Chennai, Meghalaya",4.12
+155,Khurana-Chand,"Thane, Chhattisgarh",4.15
+156,Zacharia Ltd,"Chinsurah, Madhya Pradesh",3.64
+157,Chaudry-Bora,"Alappuzha, Uttar Pradesh",4.93
+158,"Sur, Sha And Kamdar","Raurkela Industrial Township, Arunachal Pradesh",4.24
+159,"Saini, Kothari And Bhagat","Panchkula, Tamil Nadu",3.4
+160,Bhalla-Krishnan,"Alappuzha, Jharkhand",4.33
+161,Sunder Ltd,"Kalyan-Dombivli, Telangana",3.51
+162,Batra-Kaul,"Ambattur, Andhra Pradesh",4.39
+163,Dewan Group,"Lucknow, Kerala",4.58
+164,Varughese Group,"Udaipur, Haryana",3.59
+165,"Gill, Kaur And Gera","Bathinda, Maharashtra",4.48
+166,Shere Ltd,"Vijayanagaram, Tripura",4.21
+167,Seshadri Llc,"Bidar, Madhya Pradesh",4.41
+168,Handa Ltd,"Pondicherry, Odisha",4.95
+169,Kashyap Inc,"Panvel, Haryana",3.88
+170,Chaudry Ltd,"Ambarnath, Mizoram",3.62
+171,Soni-Kaul,"Burhanpur, Manipur",3.56
+172,Mahajan-Dua,"Moradabad, Andhra Pradesh",3.59
+173,"Walia, Sant And Sekhon","Amaravati, Karnataka",3.96
+174,"Lata, Bali And Dhar","Noida, Jharkhand",4.17
+175,Kakar Inc,"Kishanganj, Maharashtra",4.14
+176,Choudhary Group,"Ramgarh, Tripura",4.41
+177,Banik-Sawhney,"Bally, Haryana",4.01
+178,Sastry Inc,"Ujjain, Bihar",4.73
+179,Basak Ltd,"Faridabad, Madhya Pradesh",3.87
+180,Raj-Chakrabarti,"Warangal, Madhya Pradesh",5.0
+181,"Kanda, Lalla And Agrawal","Mysore, Karnataka",4.31
+182,Brahmbhatt-Datta,"Vasai-Virar, West Bengal",3.57
+183,Bandi Inc,"Kishanganj, Mizoram",3.46
+184,"Kata, Mangal And Bora","Aurangabad, Gujarat",4.24
+185,Bandi-Toor,"Rajkot, Maharashtra",3.89
+186,Das-Mandal,"Mysore, Gujarat",4.36
+187,"Mammen, Gole And Dugar","Katihar, Uttarakhand",4.24
+188,Roy Group,"Rajpur Sonarpur, Andhra Pradesh",3.96
+189,"Batta, Kaur And Sodhi","Thrissur, Tamil Nadu",3.58
+190,Sankar Llc,"Tiruppur, Haryana",3.24
+191,Varma-Sawhney,"Salem, Karnataka",3.78
+192,"Rajagopalan, Sur And Jain","Kochi, Kerala",4.43
+193,"Yohannan, Behl And Madan","Asansol, Madhya Pradesh",4.11
+194,Ramanathan Ltd,"Imphal, West Bengal",3.38
+195,"Bansal, Dasgupta And Agarwal","Jalgaon, Gujarat",4.09
+196,Chad And Sons,"Jamalpur, Andhra Pradesh",4.19
+197,"Issac, Contractor And Ganesh","Gaya, Manipur",3.56
+198,Bhakta Llc,"Tiruvottiyur, Mizoram",4.08
+199,Kakar Group,"Gudivada, Goa",4.03
+200,Sastry Ltd,"Varanasi, Odisha",3.43

@@ -1,0 +1,9 @@
+material_id,material_name,category,cost_per_unit,supplier_id
+1,Steel Rod,Metals,441.14,17
+2,Plastic Resin,Polymers,427.36,137
+3,Aluminium Sheet,Metals,357.19,176
+4,Lithium Cell,Electronics,285.35,170
+5,Glass Panel,Glass & Ceramics,408.49,99
+6,Copper Wire,Metals,142.98,152
+7,Rubber Gasket,Polymers,458.36,135
+8,Silicon Chip,Electronics,260.73,173

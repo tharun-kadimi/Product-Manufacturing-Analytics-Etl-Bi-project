@@ -1,0 +1,9 @@
+product_id,product_name,category,unit_cost,unit_price,profit
+1,Electric Scooter,Automotive,355.42,441.63,86.20999999999998
+2,Smartwatch,Electronics,517.43,636.68,119.25
+3,Solar Panel,Energy,909.29,1106.21,196.92000000000007
+4,Laptop,Electronics,663.09,970.16,307.06999999999994
+5,Water Purifier,Home Appliance,737.62,1030.38,292.7600000000001
+6,EV Battery Pack,Automotive,324.03,579.72,255.69000000000005
+7,Mobile Phone,Electronics,871.15,1495.1,623.9499999999999
+8,LED Bulb,Energy,400.2,489.56,89.36000000000001
